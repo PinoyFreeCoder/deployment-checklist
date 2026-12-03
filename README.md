@@ -15,6 +15,9 @@ CONTRIBUTING.md      how to add a stack-specific checklist
 checklists/
   base.md            the base checklist — applies to ANY stack (start here)
   _template.md       skeleton to copy when adding a stack checklist
+  laravel.md         Laravel (PHP) extras — extends base
+  nextjs.md          Next.js (React) extras — extends base
+  rust.md            Rust (Cargo) extras — extends base
   go.md              (example) Go-specific extras — extends base
   java.md            (example) Java-specific extras — extends base
 ```
